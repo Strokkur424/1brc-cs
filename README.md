@@ -66,7 +66,7 @@ stop you from experimenting with the version.
 
 To compile the solution from the cmd line, run the following command:
 ```bash
-dotnet build --configuration Release
+dotnet build -c Release
 ```
 
 The compiled binary will be present under `/bin/Release/net10.0`, named `1brc-cs(.exe)`.
@@ -79,7 +79,7 @@ You need to pass the file path to a `measurements.txt` containing the 1brc measu
 a measurements file, you can use the instructions provided
 [on the official 1brc repository](https://github.com/gunnarmorling/1brc/tree/main#running-the-challenge).
 
-The following requires that `1brc`, `1brc-dll`, and `1brc-cs.runtimeconfig.json` are present in the current folder,
+The following requires that `1brc-cs`, `1brc-cs.dll`, and `1brc-cs.runtimeconfig.json` are present in the current folder,
 alongside with a `measurements.txt`.
 ```
 ./1brc-c measurements.txt
